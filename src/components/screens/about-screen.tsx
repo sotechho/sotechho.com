@@ -32,13 +32,13 @@ export const AboutScreen = () => (
       </Reveal>
       <Reveal delay={100}>
         <div className="grid grid-cols-1 gap-3 min-[761px]:grid-cols-2">
-          {ABOUT_VALUES.map(({ icon, title, desc }) => (
+          {ABOUT_VALUES.map(({ icon: Icon, title, desc }) => (
             <div
               key={title}
               className="rounded-[14px] border border-[#ebebeb] bg-[#fafafa] p-5"
             >
-              <div aria-hidden="true" className="mb-2.5 text-xl">
-                {icon}
+              <div aria-hidden="true" className="mb-2.5">
+                <Icon size={20} />
               </div>
               <h2 className="mb-1.5 text-sm font-bold">{title}</h2>
               <p className="text-[13px] leading-[1.6] text-[#595959]">{desc}</p>

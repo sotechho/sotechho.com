@@ -1,3 +1,4 @@
+import { Heart } from 'lucide-react';
 import Link from 'next/link';
 import GithubIcon from './github-icon';
 import SiteBrand from './site-brand';
@@ -29,9 +30,12 @@ const SiteFooter = () => (
           GitHub
         </Link>
       </div>
-      <p className="text-xs text-[#595959]">
-        © {new Date().getFullYear()} SoTechHo. Open Source with ♥
-      </p>
+      <div className="flex flex-row space-x-3">
+        <p className="text-xs text-[#595959]">
+          © {new Date().getFullYear()} SoTechHo. Open Source with{' '}
+        </p>
+        <Heart size={12} aria-hidden="true" fill="currentColor" />
+      </div>
     </div>
   </footer>
 );

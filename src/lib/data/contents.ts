@@ -1,11 +1,23 @@
+import {
+  CodeXml,
+  Globe,
+  GraduationCap,
+  Handshake,
+  Lightbulb,
+  LockKeyholeOpen,
+  Network,
+  UsersRound,
+} from 'lucide-react';
+import type { LucideIcon } from 'lucide-react';
+
 export type FeatureItem = {
-  icon: string;
+  icon: LucideIcon;
   label: string;
   desc: string;
 };
 
 export type AboutValue = {
-  icon: string;
+  icon: LucideIcon;
   title: string;
   desc: string;
 };
@@ -36,22 +48,22 @@ export const STATS: readonly StatItem[] = [
 
 export const ABOUT_VALUES: readonly AboutValue[] = [
   {
-    icon: '🔓',
+    icon: LockKeyholeOpen,
     title: 'Open Source First',
     desc: 'Everything we build is public and permissively licensed.',
   },
   {
-    icon: '🤝',
+    icon: Handshake,
     title: 'No Gatekeeping',
     desc: 'All skill levels are equally valued and welcomed.',
   },
   {
-    icon: '🌍',
+    icon: Globe,
     title: 'Global Reach',
     desc: 'Somalis in every timezone, contributing every day.',
   },
   {
-    icon: '💡',
+    icon: Lightbulb,
     title: 'Purpose Driven',
     desc: 'We build things that matter to our community.',
   },
@@ -59,22 +71,22 @@ export const ABOUT_VALUES: readonly AboutValue[] = [
 
 export const WHAT: readonly FeatureItem[] = [
   {
-    icon: '→',
+    icon: CodeXml,
     label: 'Open Source Projects',
     desc: 'We build tools that solve real problems — in the open, for everyone.',
   },
   {
-    icon: '→',
+    icon: UsersRound,
     label: 'Collaborative Culture',
     desc: 'No gatekeeping. Every skill level is welcome and every voice matters.',
   },
   {
-    icon: '→',
+    icon: GraduationCap,
     label: 'Mentorship & Learning',
     desc: 'Experienced members help newcomers grow through code reviews and pair sessions.',
   },
   {
-    icon: '→',
+    icon: Network,
     label: 'Global Somali Network',
     desc: 'Connecting technologists from Mogadishu to Minneapolis through shared purpose.',
   },
