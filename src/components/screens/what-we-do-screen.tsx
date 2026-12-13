@@ -25,9 +25,9 @@ export const WhatWeDoScreen = () => (
           <div className="h-full rounded-2xl border border-[#ebebeb] p-7 px-6 transition-[border-color,box-shadow] hover:border-[#ccc] hover:shadow-[0_4px_24px_rgba(0,0,0,0.06)]">
             <div
               aria-hidden="true"
-              className="mb-4 font-mono text-xl text-[#595959]"
+              className="mb-4 text-[#595959]"
             >
-              {item.icon}
+              <item.icon size={20} />
             </div>
             <h3 className="mb-2.5 text-base font-bold tracking-[-0.3px]">
               {item.label}
