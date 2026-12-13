@@ -46,6 +46,13 @@ export const PAGE_SEO = {
       'Connect with Somali technologists worldwide and help build an open, welcoming technology community through software and AI.',
     priority: 0.7,
   },
+  sitemap: {
+    path: '/sitemap/',
+    title: 'Sitemap',
+    description:
+      'Browse every page and internal destination on the SoTechHo website.',
+    priority: 0.5,
+  },
 } as const;
 
 type PageSeo = (typeof PAGE_SEO)[keyof typeof PAGE_SEO];
