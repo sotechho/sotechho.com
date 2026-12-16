@@ -20,6 +20,12 @@ const SiteFooter = () => (
           sotechho.com
         </Link>
         <Link
+          href="/sitemap"
+          className="text-[13px] font-medium text-[#595959] no-underline transition-colors hover:text-[#111]"
+        >
+          Sitemap
+        </Link>
+        <Link
           href="https://github.com/sotechho"
           target="_blank"
           rel="noreferrer"

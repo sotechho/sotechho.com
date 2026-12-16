@@ -57,7 +57,7 @@ const SiteHeader = () => {
           <Link href="/" aria-label="SoTechHo home" className="inline-flex">
             <SiteBrand />
           </Link>
-          <div className="hidden items-center gap-8 md:flex">
+          <div className="hidden items-center gap-4 md:flex lg:gap-8">
             {NAV_ITEMS.map(({ label, href }) => (
               <Link
                 key={href}
