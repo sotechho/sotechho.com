@@ -36,6 +36,7 @@ export type StatItem = {
 export const NAV_ITEMS = [
   { label: 'About', href: '/about' },
   { label: 'What We Do', href: '/what-we-do' },
+  { label: 'Learn', href: '/learning-resources' },
   { label: 'Join Us', href: '/join-us' },
   { label: 'Community', href: '/community' },
 ] as const;

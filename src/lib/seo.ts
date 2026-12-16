@@ -46,6 +46,13 @@ export const PAGE_SEO = {
       'Connect with Somali technologists worldwide and help build an open, welcoming technology community through software and AI.',
     priority: 0.7,
   },
+  learningResources: {
+    path: '/learning-resources/',
+    title: 'Learning Resources',
+    description:
+      'Explore curated video courses and playlists in Somali and English across software development, cloud, DevOps, networking, and AI.',
+    priority: 0.7,
+  },
   sitemap: {
     path: '/sitemap/',
     title: 'Sitemap',
